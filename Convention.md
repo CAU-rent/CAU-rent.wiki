@@ -24,7 +24,9 @@
 ```
 
 ## ✅ Branch
-`git branch 타입/이슈번호-설명`
+브랜치 생성 : `git branch 이름(타입/이슈번호-설명)`
+
+브랜치 이동 : `git checkout 이름`
 
 Issue 생성 후 표시되는 **Issue Number** 를 참조하여 Branch Name를 작성한다.
 
